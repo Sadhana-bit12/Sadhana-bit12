@@ -1,4 +1,4 @@
-Hi there, I'm Sadhna Kumari! 👋
+Hi there, I'm Sadhana Kumari! 👋
 
 💻 Aspiring Data Science Professional | Python Learner
 
